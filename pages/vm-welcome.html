@@ -1,259 +1,247 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Welcome — RumptyCloud</title>
-    <meta name="description" content="Your RumptyCloud VM is up. Stop the welcome service when you are ready to use this port.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1080 1080' fill='none'%3E%3Crect width='1080' height='1080' rx='229.42' fill='%2315171b'/%3E%3Cpath fill='%236abdea' d='M518.21,283.53v104.18c-20.73,7.31-38.67,22.33-49.83,42.52-8.1,14.88-11.43,31.49-11.3,48.64,0,3.32-3.45,5.98-6.78,4.78-21-7.84-44.12-4.52-61.79,9.57-7.71,6.11-13.82,13.95-17.94,22.72h-87.04c-33.09,0-59.93-26.84-59.93-59.93v-172.49c0-33.09,26.84-59.93,59.93-59.93h174.75c33.09,0,59.93,26.84,59.93,59.93Z'/%3E%3Cpath fill='%2367c192' d='M856.41,373.9v82.12c0,33.09-26.84,59.93-60.07,59.93h-69.37c-1.2-2.39-2.53-4.78-3.99-7.18-15.95-25.25-46.78-35.61-74.68-25.25-1.99.66-3.99.4-5.45-.66-1.06-.93-2.13-2.52-2.13-4.78.8-49.3-34.02-88.64-79.07-94.62v-99.93c0-33.09,26.84-59.93,60.07-59.93h84.25c83.05,0,150.43,67.24,150.43,150.3Z'/%3E%3Cpath fill='%23f26b32' d='M518.21,656.15v138.2c0,33.09-26.84,59.93-59.93,59.93h-174.75c-33.09,0-59.93-26.84-59.93-59.93v-172.49c0-33.09,26.84-59.93,59.93-59.93h83.98c7.71,25.91,31.1,45.18,59.67,45.18h40.53s50.5,2.39,50.5,49.04Z'/%3E%3Cpath fill='%23f0e9d7' d='M856.41,711.7v75.61c0,36.94-30.03,66.98-66.98,66.98h-77.87c-82.79,0-149.9-67.11-149.9-149.77v-48.37s6.11-49.04,50.23-49.04h59.53c22.19,0,41.86-12.76,52.62-30.96,2.39-3.99,4.25-8.24,5.58-12.49,71.76,11.03,126.78,73.09,126.78,148.04Z'/%3E%3C/svg%3E">
-    <style>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Your VM is ready — Rumpty Cloud</title>
+  <meta name="description" content="Your Rumpty Cloud VM is up. Stop the welcome server when you are ready to use port 8080.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400..500&family=Inter:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1080 1080' fill='none'%3E%3Crect width='1080' height='1080' rx='229.42' fill='%2315171b'/%3E%3Cpath fill='%236abdea' d='M518.21,283.53v104.18c-20.73,7.31-38.67,22.33-49.83,42.52-8.1,14.88-11.43,31.49-11.3,48.64,0,3.32-3.45,5.98-6.78,4.78-21-7.84-44.12-4.52-61.79,9.57-7.71,6.11-13.82,13.95-17.94,22.72h-87.04c-33.09,0-59.93-26.84-59.93-59.93v-172.49c0-33.09,26.84-59.93,59.93-59.93h174.75c33.09,0,59.93,26.84,59.93,59.93Z'/%3E%3Cpath fill='%2367c192' d='M856.41,373.9v82.12c0,33.09-26.84,59.93-60.07,59.93h-69.37c-1.2-2.39-2.53-4.78-3.99-7.18-15.95-25.25-46.78-35.61-74.68-25.25-1.99.66-3.99.4-5.45-.66-1.06-.93-2.13-2.52-2.13-4.78.8-49.3-34.02-88.64-79.07-94.62v-99.93c0-33.09,26.84-59.93,60.07-59.93h84.25c83.05,0,150.43,67.24,150.43,150.3Z'/%3E%3Cpath fill='%23f26b32' d='M518.21,656.15v138.2c0,33.09-26.84,59.93-59.93,59.93h-174.75c-33.09,0-59.93-26.84-59.93-59.93v-172.49c0-33.09,26.84-59.93,59.93-59.93h83.98c7.71,25.91,31.1,45.18,59.67,45.18h40.53s50.5,2.39,50.5,49.04Z'/%3E%3Cpath fill='%23f0e9d7' d='M856.41,711.7v75.61c0,36.94-30.03,66.98-66.98,66.98h-77.87c-82.79,0-149.9-67.11-149.9-149.77v-48.37s6.11-49.04,50.23-49.04h59.53c22.19,0,41.86-12.76,52.62-30.96,2.39-3.99,4.25-8.24,5.58-12.49,71.76,11.03,126.78,73.09,126.78,148.04Z'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --background: #0f0f0f;
+      --foreground: #fafafa;
+      --muted: #a1a1a1;
+      --ring: #737373;
+      --card: #171717;
+      --secondary: #262626;
+      --shadow-hairline: inset 0 0.75px 0 0 rgba(255, 255, 255, 0.03), inset 0 0 0 0.75px rgba(255, 255, 255, 0.06), 0 0 0 0.75px rgba(0, 0, 0, 0.1), 0 2px 2px 0 rgba(0, 0, 0, 0.1), 0 4px 4px 0 rgba(0, 0, 0, 0.1);
+      --sky: #6abdea;
+      --leaf: #67c192;
+      --clay: #f26b32;
+      --cream: #f0e9d7;
+      --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+      --font-display: "Host Grotesk", var(--font-sans);
+      --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    @media (prefers-color-scheme: light) {
       :root {
-        --bg: #0c0f14;
-        --bg-2: #11151c;
-        --ink: #f5efe4;
-        --ink-2: #c9c1b3;
-        --ink-3: #7d7568;
-        --line: rgba(245, 239, 228, 0.08);
-        --line-2: rgba(245, 239, 228, 0.14);
-        --accent: #59C2FF;
-        --font-display: "Bricolage Grotesque", "Space Grotesk", system-ui, sans-serif;
-        --font-body: "Space Grotesk", system-ui, sans-serif;
-        --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+        --background: #fafafa;
+        --foreground: #0a0a0a;
+        --muted: #5c5c5c;
+        --ring: #a1a1a1;
+        --card: #ffffff;
+        --secondary: #f2f2f2;
+        --shadow-hairline: 0 0 0 0.5px rgba(0, 0, 0, 0.06), 0 0.5px 2px -0.5px rgba(0, 0, 0, 0.06), 0 1px 4px 0 rgba(0, 0, 0, 0.04);
+        --cream: #e4dcc6;
       }
-      * { box-sizing: border-box; }
-      html, body { margin: 0; padding: 0; }
-      body {
-        min-height: 100vh;
-        font-family: var(--font-body);
-        color: var(--ink);
-        background: var(--bg);
-        -webkit-font-smoothing: antialiased;
-        overflow-x: hidden;
-      }
-      body::before {
-        content: "";
-        position: fixed;
-        inset: 0;
-        background-image:
-          linear-gradient(rgba(245, 239, 228, 0.04) 1px, transparent 1px),
-          linear-gradient(90deg, rgba(245, 239, 228, 0.04) 1px, transparent 1px);
-        background-size: 40px 40px;
-        mask-image: radial-gradient(ellipse 70% 55% at 50% 20%, #000 12%, transparent 72%);
-        pointer-events: none;
-      }
-      .shell {
-        position: relative;
-        min-height: 100vh;
-        display: grid;
-        place-items: center;
-        padding: 48px 24px;
-      }
-      main {
-        width: min(100%, 640px);
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-      }
-      .brand {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 10px;
-        margin-bottom: 40px;
-        text-decoration: none;
-        color: inherit;
-      }
-      .brand-row {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        font-family: var(--font-display);
-        font-weight: 800;
-        font-size: 18px;
-        letter-spacing: -0.025em;
-      }
-      .brand-row svg {
-        width: 40px;
-        height: 40px;
-        border-radius: 9px;
-        display: block;
-      }
-      .brand-row .cloud { color: var(--accent); }
-      .tagline {
-        font-family: var(--font-mono);
-        font-size: 11px;
-        letter-spacing: 0.08em;
-        text-transform: lowercase;
-        color: var(--ink-3);
-      }
-      .chip {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        font-family: var(--font-mono);
-        font-size: 11px;
-        letter-spacing: 0.14em;
-        text-transform: uppercase;
-        color: var(--ink-3);
-        margin-bottom: 16px;
-      }
-      .chip::before {
-        content: "";
-        width: 24px;
-        height: 1px;
-        background: var(--accent);
-      }
-      h1 {
-        margin: 0;
-        font-family: var(--font-display);
-        font-size: clamp(40px, 8vw, 64px);
-        line-height: 1;
-        font-weight: 700;
-        letter-spacing: -0.025em;
-        text-wrap: balance;
-      }
-      .lede {
-        margin: 18px auto 0;
-        max-width: 460px;
-        font-size: 17px;
-        line-height: 1.55;
-        color: var(--ink-2);
-        text-wrap: pretty;
-      }
-      .panel {
-        width: min(100%, 520px);
-        margin: 32px auto 0;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      background: var(--background);
+      color: var(--foreground);
+      font: 15px/1.5 var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 16px;
+      text-align: center;
+    }
+    h1 {
+      margin: 40px 0 8px;
+      font: 450 24px/1.2 var(--font-display);
+      letter-spacing: -0.01em;
+      text-wrap: balance;
+    }
+    p {
+      margin: 0;
+      max-width: 340px;
+      color: var(--muted);
+      text-wrap: pretty;
+    }
+    footer {
+      padding: 24px 16px;
+      text-align: center;
+      font-size: 13px;
+    }
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+    footer a:hover { color: var(--foreground); }
+
+    /* The logo's four pieces. */
+    .pieces {
+      display: flex;
+      gap: 16px;
+    }
+    .pieces > i {
+      display: block;
+      width: 40px;
+      height: 40px;
+    }
+    .sky { background: var(--sky); border-radius: 8px; }
+    .leaf { background: var(--leaf); border-radius: 999px 999px 8px 8px; }
+    .cream { background: var(--cream); border-radius: 8px 8px 999px 999px; }
+    .clay {
+      display: flex !important;
+      align-items: center;
+      justify-content: center;
+    }
+    .clay::before {
+      content: "";
+      width: 30px;
+      height: 30px;
+      border-radius: 2px;
+      background: var(--clay);
+      transform: rotate(45deg);
+    }
+
+    /* The copy command, as CopyCommand on rumptycloud.com: a pill with a round copy button. */
+    .command {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      max-width: 100%;
+      height: 44px;
+      margin-top: 24px;
+      padding: 0 6px 0 18px;
+      border-radius: 999px;
+      background: var(--card);
+      box-shadow: var(--shadow-hairline);
+    }
+    .command code {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font: 13px/20px var(--font-mono);
+    }
+    /* Too narrow for the command on one line: wrap it rather than hide the service name. */
+    @media (max-width: 479px) {
+      .command {
+        height: auto;
+        padding: 6px 6px 6px 18px;
+        border-radius: 22px;
         text-align: left;
       }
-      .panel-label {
-        margin: 0 0 10px;
-        font-family: var(--font-mono);
-        font-size: 11px;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: var(--ink-3);
+      .command code {
+        padding: 4px 0;
+        white-space: normal;
       }
-      .cmd {
-        display: flex;
-        align-items: stretch;
-        border: 1px solid var(--line-2);
-        border-radius: 14px;
-        background: var(--bg-2);
-        overflow: hidden;
-      }
-      .cmd code {
-        flex: 1;
-        min-width: 0;
-        padding: 14px 16px;
-        font-family: var(--font-mono);
-        font-size: 12px;
-        line-height: 1.55;
-        color: var(--ink);
-        overflow-x: auto;
-        white-space: nowrap;
-      }
-      .cmd button {
-        flex-shrink: 0;
-        border: 0;
-        border-left: 1px solid var(--line);
-        background: transparent;
-        color: var(--accent);
-        font-family: var(--font-body);
-        font-size: 13px;
-        font-weight: 600;
-        padding: 0 16px;
-        cursor: pointer;
-      }
-      .cmd button:hover { background: rgba(89, 194, 255, 0.08); }
-      .cmd button:focus-visible {
-        outline: 2px solid var(--accent);
-        outline-offset: -2px;
-      }
-      @media (max-width: 560px) {
-        .cmd {
-          flex-direction: column;
-        }
-        .cmd code {
-          white-space: normal;
-        }
-        .cmd button {
-          border-left: 0;
-          border-top: 1px solid var(--line);
-          height: 44px;
-        }
-      }
-      .hint {
-        margin: 14px 0 0;
-        font-size: 14px;
-        line-height: 1.5;
-        color: var(--ink-3);
-      }
-    </style>
-  </head>
-  <body>
-    <div class="shell">
-      <main>
-        <a class="brand" href="https://rumptycloud.com">
-          <span class="brand-row">
-            <svg viewBox="0 0 1080 1080" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <rect width="1080" height="1080" rx="229.42" fill="#15171b"/>
-              <path fill="#6abdea" d="M518.21,283.53v104.18c-20.73,7.31-38.67,22.33-49.83,42.52-8.1,14.88-11.43,31.49-11.3,48.64,0,3.32-3.45,5.98-6.78,4.78-21-7.84-44.12-4.52-61.79,9.57-7.71,6.11-13.82,13.95-17.94,22.72h-87.04c-33.09,0-59.93-26.84-59.93-59.93v-172.49c0-33.09,26.84-59.93,59.93-59.93h174.75c33.09,0,59.93,26.84,59.93,59.93Z"/>
-              <path fill="#67c192" d="M856.41,373.9v82.12c0,33.09-26.84,59.93-60.07,59.93h-69.37c-1.2-2.39-2.53-4.78-3.99-7.18-15.95-25.25-46.78-35.61-74.68-25.25-1.99.66-3.99.4-5.45-.66-1.06-.93-2.13-2.52-2.13-4.78.8-49.3-34.02-88.64-79.07-94.62v-99.93c0-33.09,26.84-59.93,60.07-59.93h84.25c83.05,0,150.43,67.24,150.43,150.3Z"/>
-              <path fill="#f26b32" d="M518.21,656.15v138.2c0,33.09-26.84,59.93-59.93,59.93h-174.75c-33.09,0-59.93-26.84-59.93-59.93v-172.49c0-33.09,26.84-59.93,59.93-59.93h83.98c7.71,25.91,31.1,45.18,59.67,45.18h40.53s50.5,2.39,50.5,49.04Z"/>
-              <path fill="#f0e9d7" d="M856.41,711.7v75.61c0,36.94-30.03,66.98-66.98,66.98h-77.87c-82.79,0-149.9-67.11-149.9-149.77v-48.37s6.11-49.04,50.23-49.04h59.53c22.19,0,41.86-12.76,52.62-30.96,2.39-3.99,4.25-8.24,5.58-12.49,71.76,11.03,126.78,73.09,126.78,148.04Z"/>
-            </svg>
-            <span>Rumpty<span class="cloud">Cloud</span></span>
-          </span>
-          <span class="tagline">the cloud, for all</span>
-        </a>
-        <div class="chip">Your VM</div>
-        <h1>Hey, welcome to RumptyCloud.</h1>
-        <p class="lede">Let's build something cool together. This page is holding port 8080 until you start your own app.</p>
-        <div class="panel">
-          <p class="panel-label">Stop the welcome server</p>
-          <div class="cmd">
-            <code id="stop-cmd">sudo systemctl disable --now rumpty-welcome.service</code>
-            <button type="button" id="copy-btn" aria-label="Copy stop command">Copy</button>
-          </div>
-          <p class="hint">SSH in, click copy, paste, and this page will get out of the way.</p>
-        </div>
-      </main>
+      .command code span { white-space: nowrap; }
+    }
+    .copy {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      padding: 0;
+      border: 0;
+      border-radius: 999px;
+      background: var(--secondary);
+      color: var(--muted);
+      cursor: pointer;
+      outline: none;
+      transition: color 150ms ease-out;
+    }
+    .copy:hover { color: var(--foreground); }
+    .copy:focus-visible {
+      outline: 3px solid color-mix(in srgb, var(--ring) 50%, transparent);
+    }
+    .copy svg {
+      width: 14px;
+      height: 14px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .copy .tick, .copy.copied .clipboard { display: none; }
+    .copy.copied .tick { display: block; }
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="pieces" aria-hidden="true">
+      <i class="sky"></i>
+      <i class="leaf"></i>
+      <i class="clay"></i>
+      <i class="cream"></i>
     </div>
-    <script>
-      (function () {
-        var cmd = document.getElementById("stop-cmd");
-        var btn = document.getElementById("copy-btn");
-        if (!cmd || !btn) return;
-        var text = cmd.textContent.replace(/^\s+|\s+$/g, "");
-        var timer;
-        function copied() {
-          btn.textContent = "Copied";
-          clearTimeout(timer);
-          timer = setTimeout(function () { btn.textContent = "Copy"; }, 1600);
+    <h1>Your VM is ready</h1>
+    <p>Run this on the VM to free up port 8080.</p>
+    <div class="command">
+      <code id="stop-command">sudo systemctl disable <span>--now</span> <span>rumpty-welcome.service</span></code>
+      <button class="copy" type="button" id="copy-button" aria-label="Copy command">
+        <svg class="clipboard" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 14.5C7.5 11.2002 7.5 9.55025 8.52513 8.52513C9.55025 7.5 11.2002 7.5 14.5 7.5C17.7998 7.5 19.4497 7.5 20.4749 8.52513C21.5 9.55025 21.5 11.2002 21.5 14.5C21.5 17.7998 21.5 19.4497 20.4749 20.4749C19.4497 21.5 17.7998 21.5 14.5 21.5C11.2002 21.5 9.55025 21.5 8.52513 20.4749C7.5 19.4497 7.5 17.7998 7.5 14.5Z"/><path d="M7.5 16.5C6.10355 16.5 5.40533 16.5 4.84402 16.3036C3.83866 15.9518 3.0482 15.1613 2.69641 14.156C2.5 13.5947 2.5 12.8964 2.5 11.5V9.5C2.5 6.20017 2.5 4.55025 3.52513 3.52513C4.55025 2.5 6.20017 2.5 9.5 2.5H11.5C12.8964 2.5 13.5947 2.5 14.156 2.69641C15.1613 3.0482 15.9518 3.83866 16.3036 4.84402C16.5 5.40533 16.5 6.10355 16.5 7.5"/></svg>
+        <svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 14L8.5 17.5L19 6.5"/></svg>
+      </button>
+      <span class="visually-hidden" id="copy-status" aria-live="polite"></span>
+    </div>
+  </main>
+  <footer>
+    <a href="https://rumptycloud.com">Hosted on Rumpty Cloud</a>
+  </footer>
+  <script>
+    (function () {
+      var command = document.getElementById("stop-command");
+      var button = document.getElementById("copy-button");
+      var status = document.getElementById("copy-status");
+      var text = command.textContent.trim();
+      var timer;
+      function copied() {
+        button.classList.add("copied");
+        status.textContent = "Command copied";
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          button.classList.remove("copied");
+          status.textContent = "";
+        }, 2000);
+      }
+      function fallback() {
+        var area = document.createElement("textarea");
+        area.value = text;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.left = "-9999px";
+        document.body.appendChild(area);
+        area.select();
+        try { if (document.execCommand("copy")) copied(); } catch (e) {}
+        document.body.removeChild(area);
+      }
+      button.addEventListener("click", function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(copied, fallback);
+          return;
         }
-        function fallback() {
-          var area = document.createElement("textarea");
-          area.value = text;
-          area.setAttribute("readonly", "");
-          area.style.position = "fixed";
-          area.style.left = "-9999px";
-          document.body.appendChild(area);
-          area.select();
-          try { document.execCommand("copy"); copied(); } catch (e) {}
-          document.body.removeChild(area);
-        }
-        btn.addEventListener("click", function () {
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(copied).catch(fallback);
-            return;
-          }
-          fallback();
-        });
-      })();
-    </script>
-  </body>
+        fallback();
+      });
+    })();
+  </script>
+</body>
 </html>

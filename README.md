@@ -14,7 +14,7 @@ Each page is one self-contained HTML file in `pages/`, with inline CSS, an inlin
 | `lb-no-targets.html` | A load balancer has no VMs behind it yet. | 503 | https://deded-bd51b79a.rumptycloud.app |
 | `vm-welcome.html` | A new VM's welcome server, holding port 8080 until the customer starts their own app. | 200 | https://concise-crab-7f5a49.rumptycloud.app |
 
-`wake.html` has the new design. The other four are copies of the live pages, captured on 18 December 2026, waiting for theirs.
+Every page follows the design system at https://rumptycloud.com/brand. The live pages still use the old design until the edge picks these up.
 
 ### The wake page
 
