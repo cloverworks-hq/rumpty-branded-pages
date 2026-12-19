@@ -18,7 +18,7 @@ This repository is public. Never commit secrets, internal hostnames, customer da
 
 ## Emails
 
-- Keep each template's file name and the `{{...}}` fields the backend passes it. `{{template ...}}` calls can change, as long as `partials.html` still defines every partial anything calls.
+- Keep each template's file name and the `{{...}}` fields the backend passes it. Keep `<div data-rumpty-unsubscribe></div>` in `email_footer`: the backend swaps it for the unsubscribe link that optional emails must carry. `{{template ...}}` calls can change, as long as `partials.html` still defines every partial anything calls.
 - Don't brand an email by department: no "Support" or "Billing" eyebrow. The subject line and headline already say what it is.
 - Write the body as a letter in the text colour, straight under the logo: greeting, message, the shared sign-off, then the button. Muted grey is for labels and the footer.
 - Put labelled facts (amounts, IDs, times) in a grey box between `email_details_start` and `email_details_end`, one row each: label on the left, value on the right. IDs and machine strings are Geist Mono.
