@@ -1,0 +1,11 @@
+{
+  "Username": "adaeze.okonkwo",
+  "DaysLabel": "3 days",
+  "DeleteAt": "Wed 23 Dec 2026, 01:05 UTC",
+  "URL": "https://console.rumptycloud.com/billing",
+  "Resources": [
+    {"Name": "storefront-api-prod", "Type": "Virtual machine", "Workspace": "Okonkwo Labs"},
+    {"Name": "storefront-postgres-main", "Type": "Database", "Workspace": "Okonkwo Labs"},
+    {"Name": "staging-k8s-lagos", "Type": "Kubernetes cluster", "Workspace": "Personal"}
+  ]
+}
