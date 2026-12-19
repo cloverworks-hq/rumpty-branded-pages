@@ -1,0 +1,6 @@
+{
+  "Username": "adaeze.okonkwo",
+  "Subject": "[RMP-1042] Custom domain stuck on pending SSL after moving DNS to Cloudflare",
+  "Reply": "Thanks for the details. Cloudflare's proxy was answering the certificate check, so we couldn't issue the certificate.\n\nTurn the orange cloud off for app.example.ng, wait a few minutes, then press Retry in the domain settings. Once the certificate shows as active you can turn the proxy back on.",
+  "URL": "https://console.rumptycloud.com/support"
+}

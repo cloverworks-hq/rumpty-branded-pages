@@ -34,3 +34,15 @@ python3 scripts/hop_keyframes.py
 ```
 
 It rewrites the block between the `keyframes:start` and `keyframes:end` comments in `pages/wake.html`.
+
+## Emails
+
+`emails/` holds the redesigned email templates, under the same file names as the backend's `pkg/templates/`, so they can be copied over as they are. `partials.html` holds the shared pieces every email uses. Every email changes when the partials do, so take the whole folder at once.
+
+To see them rendered with sample data, install Go and run:
+
+```sh
+go run scripts/preview_emails.go
+```
+
+It renders each email the way the backend does, with the values in `emails/samples/`, and writes the results to `emails/preview/`.

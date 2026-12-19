@@ -18,8 +18,14 @@ This repository is public. Never commit secrets, internal hostnames, customer da
 
 ## Emails
 
-- Keep each template's file name, its `{{...}}` fields and its `{{template ...}}` calls.
-- Use table layout and inline styles, with no JavaScript. Test that each email still reads in Gmail, Apple Mail and Outlook, in light and dark.
+- Keep each template's file name and the `{{...}}` fields the backend passes it. `{{template ...}}` calls can change, as long as `partials.html` still defines every partial anything calls.
+- Don't brand an email by department: no "Support" or "Billing" eyebrow. The subject line and headline already say what it is.
+- Write the body as a letter in the text colour: greeting, message, the shared sign-off, then the button. Muted grey is only for the line under the headline and the footer.
+- Templates live in `emails/` under the backend's file names, with the shared pieces in `partials.html`. The backend renders them with Go's `html/template`, so keep to what it can run: no functions, no new fields.
+- Use table layout and inline styles, with no JavaScript. Light is the default. Dark comes from the `r-*` classes in `email_styles`, which only clients that honour `prefers-color-scheme` apply.
+- The logo pieces are one image, `https://rumptycloud.com/email/pieces.png`, served from the marketing site's `public/email/`. Gmail strips SVG and ignores `transform`, so the diamond can't be drawn in HTML.
+- Give each email a sample in `emails/samples/<name>.json` with real-length values, then run `go run scripts/preview_emails.go` and open `emails/preview/`.
+- Test that each email still reads in Gmail, Apple Mail and Outlook, in light and dark.
 
 ## Checking your work
 

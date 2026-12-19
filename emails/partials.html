@@ -1,0 +1,100 @@
+{{define "email_styles"}}
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400..500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { color-scheme: light dark; supported-color-schemes: light dark; }
+  @media (prefers-color-scheme: dark) {
+    .r-bg { background-color: #0f0f0f !important; }
+    .r-fg { color: #fafafa !important; }
+    .r-muted { color: #a1a1a1 !important; }
+    .r-box { background-color: #262626 !important; }
+    .r-rule { border-color: #262626 !important; }
+    .r-button { background-color: #fafafa !important; }
+    .r-button a { color: #0a0a0a !important; }
+  }
+</style>
+{{end}}
+
+{{define "email_wrapper_start"}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="supported-color-schemes" content="light dark">
+  <title>Rumpty Cloud</title>
+  {{template "email_styles" .}}
+</head>
+<body class="r-bg" style="margin:0;padding:0;background-color:#fafafa;">
+  <table role="presentation" class="r-bg" width="100%" cellpadding="0" cellspacing="0" style="background-color:#fafafa;">
+    <tr>
+      <td align="center" style="padding:40px 16px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;">
+{{end}}
+
+{{define "email_wrapper_end"}}
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
+{{end}}
+
+{{define "email_mark"}}
+                          <img src="https://rumptycloud.com/email/pieces.png" width="166" height="32" alt="Rumpty Cloud" style="display:block;border:0;outline:none;width:166px;height:32px;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;font-weight:500;color:#0a0a0a;">
+{{end}}
+
+{{define "email_wordmark"}}
+                    {{template "email_mark" .}}
+{{end}}
+
+{{define "email_banner"}}
+          <tr>
+            <td style="padding:0 0 40px 0;">
+              {{template "email_wordmark" .}}
+            </td>
+          </tr>
+{{end}}
+
+{{define "email_card_start"}}
+          <tr>
+            <td>
+{{end}}
+
+{{define "email_card_end"}}
+            </td>
+          </tr>
+{{end}}
+
+{{define "email_eyebrow"}}
+              <p class="r-muted" style="margin:0 0 8px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;font-weight:500;line-height:20px;color:#5c5c5c;">
+                {{.}}
+              </p>
+{{end}}
+
+{{define "email_footer"}}
+          <tr>
+            <td>
+              <hr class="r-rule" style="border:0;border-top:1px solid #ececec;margin:40px 0 24px 0;">
+              <p class="r-muted" style="margin:0 0 8px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;color:#5c5c5c;">
+                <a href="https://rumptycloud.com/terms" class="r-muted" style="color:#5c5c5c;text-decoration:underline;">Terms</a> · <a href="https://rumptycloud.com/privacy" class="r-muted" style="color:#5c5c5c;text-decoration:underline;">Privacy</a> · <a href="https://rumptycloud.com/security" class="r-muted" style="color:#5c5c5c;text-decoration:underline;">Security</a> · <a href="https://console.rumptycloud.com/support" class="r-muted" style="color:#5c5c5c;text-decoration:underline;">Support</a>
+              </p>
+              <p class="r-muted" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;color:#5c5c5c;">
+                © Cloverworks Limited<br>
+                Horizon Hub Building, 49 Chivita Avenue, Ajao Estate, Airport Road, Isolo, Lagos, Nigeria
+              </p>
+            </td>
+          </tr>
+{{end}}
+
+{{define "email_divider"}}
+              <hr class="r-rule" style="border:0;border-top:1px solid #ececec;margin:32px 0;">
+{{end}}
+
+{{define "email_signoff"}}
+              <p class="r-fg" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">
+                Thanks,<br>
+                The Rumpty Cloud team
+              </p>
+{{end}}
