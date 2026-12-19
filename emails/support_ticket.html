@@ -1,0 +1,35 @@
+{{template "email_wrapper_start" .}}
+          <tr>
+            <td style="padding:0 0 40px 0;">
+              {{template "email_wordmark" .}}
+            </td>
+          </tr>
+{{template "email_card_start" .}}
+              <p class="r-fg" style="margin:0 0 24px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">
+                @{{.Username}} opened a ticket from the console. Reply from the admin console under Tickets, and the customer gets your reply by email.
+              </p>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 24px 0;">
+                <tr>
+                  <td style="padding:0 0 16px 0;">
+                    <p class="r-muted" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">From</p>
+                    <p class="r-fg" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;overflow-wrap:anywhere;">{{.CustomerEmail}}</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:0 0 16px 0;">
+                    <p class="r-muted" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">Topic</p>
+                    <p class="r-fg" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">{{.Category}}</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:0;">
+                    <p class="r-muted" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">Ticket</p>
+                    <p class="r-fg" style="margin:0;font-family:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:24px;color:#0a0a0a;overflow-wrap:anywhere;">{{.TicketUID}}</p>
+                  </td>
+                </tr>
+              </table>
+              <p class="r-muted" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">Message</p>
+              <p class="r-fg" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;white-space:pre-wrap;">{{.Body}}</p>
+{{template "email_card_end" .}}
+{{template "email_footer" .}}
+{{template "email_wrapper_end" .}}

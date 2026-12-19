@@ -1,0 +1,8 @@
+{
+  "Username": "adaeze.okonkwo",
+  "CustomerEmail": "adaeze.okonkwo@outlook.com",
+  "Category": "apps",
+  "Subject": "[HIGH] [RMP-1042] Custom domain stuck on pending SSL after moving DNS to Cloudflare",
+  "Body": "About app shop-frontend (01936f2e-8c4b-7a1d-9e3f-5b2c8d4a6e10)\n\nI moved DNS for app.example.ng to Cloudflare yesterday and the certificate has been pending since. The domain settings still say you're checking DNS.\n\nCustomers are getting a certificate warning when they open the shop, so this is urgent for us.",
+  "TicketUID": "01936f31-2b7e-7c40-a1d5-8e9f0c3b6a27"
+}
