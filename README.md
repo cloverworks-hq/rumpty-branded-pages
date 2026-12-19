@@ -6,13 +6,13 @@ Pages the Rumpty Cloud edge shows in place of a customer's app, and the emails t
 
 Each page is one self-contained HTML file in `pages/`, with inline CSS, an inline favicon and inline JavaScript. The only outside request is for Google Fonts, and each page falls back to system fonts without them. The edge should build each file into itself rather than fetch it when a request comes in, so the pages work even when other services are down.
 
-| File | Served when | Status | Example |
-| --- | --- | --- | --- |
-| `wake.html` | A sleeping app is starting. Reloads into the app once it answers. | 503 | |
-| `paused.html` | An app is paused and not serving traffic. | 503 | https://eas-rumpty-blog.rumptycloud.app |
-| `not-found.html` | No app runs at the address. | 404 | https://cut8join-c23f4fff.rumptycloud.app |
-| `lb-no-targets.html` | A load balancer has no VMs behind it yet. | 503 | https://deded-bd51b79a.rumptycloud.app |
-| `vm-welcome.html` | A new VM's welcome server, holding port 8080 until the customer starts their own app. | 200 | https://concise-crab-7f5a49.rumptycloud.app |
+| File | Served when | Status |
+| --- | --- | --- |
+| `wake.html` | A sleeping app is starting. Reloads into the app once it answers. | 503 |
+| `paused.html` | An app is paused and not serving traffic. | 503 |
+| `not-found.html` | No app runs at the address. | 404 |
+| `lb-no-targets.html` | A load balancer has no VMs behind it yet. | 503 |
+| `vm-welcome.html` | A new VM's welcome server, holding port 8080 until the customer starts their own app. | 200 |
 
 Every page follows the design system at https://rumptycloud.com/brand. The live pages still use the old design until the edge picks these up.
 
