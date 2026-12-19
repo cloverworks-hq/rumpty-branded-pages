@@ -42,11 +42,18 @@
 {{end}}
 
 {{define "email_mark"}}
-                          <img src="https://rumptycloud.com/email/pieces.png" width="166" height="32" alt="Rumpty Cloud" style="display:block;border:0;outline:none;width:166px;height:32px;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;font-weight:500;color:#0a0a0a;">
+                          <img src="https://console.rumptycloud.com/favicon.png" width="28" height="28" alt="" style="display:block;border:0;outline:none;width:28px;height:28px;border-radius:6px;">
 {{end}}
 
 {{define "email_wordmark"}}
-                    {{template "email_mark" .}}
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td style="vertical-align:middle;padding:0 8px 0 0;">
+                          {{template "email_mark" .}}
+                        </td>
+                        <td class="r-fg" style="vertical-align:middle;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:28px;font-weight:600;letter-spacing:-0.2px;color:#0a0a0a;">RumptyCloud</td>
+                      </tr>
+                    </table>
 {{end}}
 
 {{define "email_banner"}}
