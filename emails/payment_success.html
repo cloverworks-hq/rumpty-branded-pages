@@ -1,0 +1,38 @@
+{{template "email_wrapper_start" .}}
+          <tr>
+            <td style="padding:0 0 40px 0;">
+              {{template "email_wordmark" .}}
+            </td>
+          </tr>
+{{template "email_card_start" .}}
+              <p class="r-fg" style="margin:0 0 16px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">
+                Hi,
+              </p>
+              <p class="r-fg" style="margin:0 0 24px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">
+                Your payment went through, and the credit is in your Rumpty Cloud wallet.
+              </p>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 32px 0;">
+                <tr>
+                  <td style="padding:0 0 16px 0;">
+                    <p class="r-muted" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">Amount</p>
+                    <p class="r-fg" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;font-weight:500;line-height:24px;color:#0a0a0a;">{{.Amount}}</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:0;">
+                    <p class="r-muted" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">Transaction ID</p>
+                    <p class="r-fg" style="margin:0;font-family:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:24px;color:#0a0a0a;overflow-wrap:anywhere;">{{.TransactionID}}</p>
+                  </td>
+                </tr>
+              </table>
+              {{template "email_signoff" .}}
+              <table role="presentation" cellpadding="0" cellspacing="0" style="margin:32px 0 0 0;">
+                <tr>
+                  <td class="r-button" style="background-color:#0a0a0a;border-radius:999px;">
+                    <a href="{{.URL}}" style="display:inline-block;padding:0 16px;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;font-weight:500;line-height:36px;color:#fafafa;text-decoration:none;white-space:nowrap;">Open Billing</a>
+                  </td>
+                </tr>
+              </table>
+{{template "email_card_end" .}}
+{{template "email_footer" .}}
+{{template "email_wrapper_end" .}}
