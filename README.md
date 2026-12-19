@@ -46,3 +46,17 @@ go run scripts/preview_emails.go
 ```
 
 It renders each email the way the backend does, with the values in `emails/samples/`, and writes the results to `emails/preview/`.
+
+To compare with the emails the backend sends today, pass the path to its templates. The old versions render with the same samples into `emails/preview/before/`:
+
+```sh
+go run scripts/preview_emails.go path/to/backend/pkg/templates
+```
+
+### Moving the emails to the backend
+
+- Copy every `.html` file in `emails/` into the backend's `pkg/templates/`, replacing the old ones. Include `partials.html`: the templates call pieces from it that the old version doesn't define. Leave out `samples/` and `preview/`.
+- The templates use only the fields the backend already passes. Some no longer show a field, which Go's `html/template` ignores, so the send code needs no changes to render them.
+- Subjects and plain-text versions live in the backend's Go code, not here. They still have the old wording, so update each one to match its new template.
+- The logo is one image, `https://rumptycloud.com/email/pieces.png`, served from the marketing site's `public/email/`. Keep that file in place, or every email loses its logo.
+- Links to `rumptycloud.com` and `console.rumptycloud.com` are written out in full, so emails sent from staging point at production.
