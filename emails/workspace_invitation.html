@@ -1,0 +1,27 @@
+{{template "email_wrapper_start" .}}
+          <tr>
+            <td style="padding:0 0 40px 0;">
+              {{template "email_wordmark" .}}
+            </td>
+          </tr>
+{{template "email_card_start" .}}
+              <p class="r-fg" style="margin:0 0 16px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">
+                Hi,
+              </p>
+              <p class="r-fg" style="margin:0 0 16px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">
+                <span style="font-weight:500;">@{{.InviterName}}</span> invited you to join <span style="font-weight:500;">{{.WorkspaceName}}</span> on Rumpty Cloud with the <span style="font-weight:500;">{{.Role}}</span> role. The invitation works for 72 hours, and only for this email address.
+              </p>
+              <p class="r-fg" style="margin:0 0 16px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">
+                If you weren't expecting it, you can ignore this email.
+              </p>
+              {{template "email_signoff" .}}
+              <table role="presentation" cellpadding="0" cellspacing="0" style="margin:32px 0 0 0;">
+                <tr>
+                  <td class="r-button" style="background-color:#0a0a0a;border-radius:999px;">
+                    <a href="{{.URL}}" style="display:inline-block;padding:0 16px;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;font-weight:500;line-height:36px;color:#fafafa;text-decoration:none;white-space:nowrap;">Review invitation</a>
+                  </td>
+                </tr>
+              </table>
+{{template "email_card_end" .}}
+{{template "email_footer" .}}
+{{template "email_wrapper_end" .}}
