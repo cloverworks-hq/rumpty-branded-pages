@@ -1,0 +1,38 @@
+{{template "email_wrapper_start" .}}
+          <tr>
+            <td style="padding:0 0 40px 0;">
+              {{template "email_wordmark" .}}
+            </td>
+          </tr>
+{{template "email_card_start" .}}
+              <p class="r-fg" style="margin:0 0 16px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">
+                Hi {{.Username}},
+              </p>
+              <p class="r-fg" style="margin:0 0 24px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">
+                Someone just logged in to your Rumpty Cloud account. If it was you, there's nothing to do.
+              </p>
+              {{template "email_details_start" .}}
+                      <tr>
+                        <td class="r-muted" valign="top" style="width:96px;padding:5px 16px 5px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">Time</td>
+                        <td class="r-fg" valign="top" style="padding:5px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:20px;color:#0a0a0a;overflow-wrap:anywhere;word-break:break-word;">{{.Time}}</td>
+                      </tr>
+                      <tr>
+                        <td class="r-muted" valign="top" style="width:96px;padding:5px 16px 5px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">Location</td>
+                        <td class="r-fg" valign="top" style="padding:5px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:20px;color:#0a0a0a;overflow-wrap:anywhere;word-break:break-word;">{{.Location}}</td>
+                      </tr>
+                      <tr>
+                        <td class="r-muted" valign="top" style="width:96px;padding:5px 16px 5px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">IP address</td>
+                        <td class="r-fg" valign="top" style="padding:5px 0;font-family:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:20px;color:#0a0a0a;overflow-wrap:anywhere;word-break:break-word;">{{.IP}}</td>
+                      </tr>
+                      <tr>
+                        <td class="r-muted" valign="top" style="width:96px;padding:5px 16px 5px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">Device</td>
+                        <td class="r-fg" valign="top" style="padding:5px 0;font-family:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:20px;color:#0a0a0a;overflow-wrap:anywhere;word-break:break-word;">{{.UserAgent}}</td>
+                      </tr>
+              {{template "email_details_end" .}}
+              <p class="r-fg" style="margin:0 0 16px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">
+                If it wasn't you, change your password in the console right away.
+              </p>
+              {{template "email_signoff" .}}
+{{template "email_card_end" .}}
+{{template "email_footer" .}}
+{{template "email_wrapper_end" .}}

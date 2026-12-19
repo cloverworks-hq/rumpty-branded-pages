@@ -11,28 +11,22 @@
               <p class="r-fg" style="margin:0 0 24px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">
                 We charged your saved card for this cycle's usage.
               </p>
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 24px 0;">
-                <tr>
-                  <td style="padding:0 0 16px 0;">
-                    <p class="r-muted" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">Amount</p>
-                    <p class="r-fg" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;font-weight:500;line-height:24px;color:#0a0a0a;">{{.Amount}}</p>
-                  </td>
-                </tr>
-                <tr>
-                  <td style="padding:0;">
-                    <p class="r-muted" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">Card</p>
-                    <p class="r-fg" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">•••• {{.Last4}}</p>
-                  </td>
-                </tr>
-                {{if .InvoiceNumber}}
-                <tr>
-                  <td style="padding:16px 0 0 0;">
-                    <p class="r-muted" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">Invoice</p>
-                    <p class="r-fg" style="margin:0;font-family:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:24px;color:#0a0a0a;">{{.InvoiceNumber}}</p>
-                  </td>
-                </tr>
-                {{end}}
-              </table>
+              {{template "email_details_start" .}}
+                      <tr>
+                        <td class="r-muted" valign="top" style="width:96px;padding:5px 16px 5px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">Amount</td>
+                        <td class="r-fg" valign="top" style="padding:5px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;font-weight:500;line-height:20px;color:#0a0a0a;overflow-wrap:anywhere;word-break:break-word;">{{.Amount}}</td>
+                      </tr>
+                      <tr>
+                        <td class="r-muted" valign="top" style="width:96px;padding:5px 16px 5px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">Card</td>
+                        <td class="r-fg" valign="top" style="padding:5px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:20px;color:#0a0a0a;overflow-wrap:anywhere;word-break:break-word;">•••• {{.Last4}}</td>
+                      </tr>
+                      {{if .InvoiceNumber}}
+                      <tr>
+                        <td class="r-muted" valign="top" style="width:96px;padding:5px 16px 5px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5c5c5c;">Invoice</td>
+                        <td class="r-fg" valign="top" style="padding:5px 0;font-family:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:20px;color:#0a0a0a;overflow-wrap:anywhere;word-break:break-word;">{{.InvoiceNumber}}</td>
+                      </tr>
+                      {{end}}
+              {{template "email_details_end" .}}
               <p class="r-fg" style="margin:0 0 16px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">
                 Didn't expect this charge? Let us know through <a href="https://console.rumptycloud.com/support" class="r-fg" style="color:#0a0a0a;text-decoration:underline;">Support</a>.
               </p>

@@ -21,6 +21,7 @@ This repository is public. Never commit secrets, internal hostnames, customer da
 - Keep each template's file name and the `{{...}}` fields the backend passes it. `{{template ...}}` calls can change, as long as `partials.html` still defines every partial anything calls.
 - Don't brand an email by department: no "Support" or "Billing" eyebrow. The subject line and headline already say what it is.
 - Write the body as a letter in the text colour, straight under the logo: greeting, message, the shared sign-off, then the button. Muted grey is for labels and the footer.
+- Put labelled facts (amounts, IDs, times) in a grey box between `email_details_start` and `email_details_end`, one row each: label on the left, value on the right. IDs and machine strings are Geist Mono.
 - No headline by default: the subject line already says what the email is, and a headline would repeat it in the inbox preview. Add one only when the email warns about something or is long enough to need a title to scan.
 - Templates live in `emails/` under the backend's file names, with the shared pieces in `partials.html`. The backend renders them with Go's `html/template`, so keep to what it can run: no functions, no new fields.
 - Use table layout and inline styles, with no JavaScript. Light is the default. Dark comes from the `r-*` classes in `email_styles`, which only clients that honour `prefers-color-scheme` apply.
