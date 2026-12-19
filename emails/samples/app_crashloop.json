@@ -1,0 +1,10 @@
+{
+  "Username": "adaeze.okonkwo",
+  "AppName": "storefront-api",
+  "WorkspaceName": "Okonkwo Labs",
+  "Reason": "Last log output:\nTraceback (most recent call last):\n  File \"/app/main.py\", line 3, in <module>\n    from fastapi import FastAPI\nModuleNotFoundError: No module named 'fastapi'",
+  "URL": "https://console.rumptycloud.com/deployments/a41c7e92-3b5d-4f08-9e6a-7c2d1b0f8e35?workspace=okonkwo-labs",
+  "SupportURL": "https://discord.gg/BnFdQrMBhC",
+  "RolledBack": false,
+  "Paused": true
+}
