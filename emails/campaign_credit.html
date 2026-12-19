@@ -1,0 +1,27 @@
+{{template "email_wrapper_start" .}}
+          <tr>
+            <td style="padding:0 0 40px 0;">
+              {{template "email_wordmark" .}}
+            </td>
+          </tr>
+{{template "email_card_start" .}}
+              <p class="r-fg" style="margin:0 0 16px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">
+                Hi {{.Username}},
+              </p>
+              <p class="r-fg" style="margin:0 0 16px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">
+                We've added <span style="font-weight:500;">{{.CreditLabel}}</span> to your wallet for the DevCenter build sprint. Use it to launch a machine, deploy an app or run a database.
+              </p>
+              <p class="r-fg" style="margin:0 0 16px 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#0a0a0a;">
+                If you get stuck, ask us on <a href="{{.SupportURL}}" class="r-fg" style="color:#0a0a0a;text-decoration:underline;">Discord</a>.
+              </p>
+              {{template "email_signoff" .}}
+              <table role="presentation" cellpadding="0" cellspacing="0" style="margin:32px 0 0 0;">
+                <tr>
+                  <td class="r-button" style="background-color:#0a0a0a;border-radius:999px;">
+                    <a href="{{.URL}}" style="display:inline-block;padding:0 16px;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;font-weight:500;line-height:36px;color:#fafafa;text-decoration:none;white-space:nowrap;">Open Billing</a>
+                  </td>
+                </tr>
+              </table>
+{{template "email_card_end" .}}
+{{template "email_footer" .}}
+{{template "email_wrapper_end" .}}
