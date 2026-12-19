@@ -1,0 +1,8 @@
+{
+  "Username": "adaeze.okonkwo",
+  "AppName": "storefront-web",
+  "WorkspaceName": "Okonkwo Labs",
+  "Reason": "Build failed.\n\n#17 0.164 > next build\n#17 7.063  ✓ Compiled successfully\n#17 9.943 Failed to compile.\n#17 9.943 ./app/page.tsx:330:8\n#17 9.943 Type error: Property 'onRemove' is missing in type 'CartDrawerProps'.\n#17 9.943  330 | <CartDrawer\nerror: failed to solve: process \"npm run build\" did not complete successfully: exit code: 1",
+  "URL": "https://console.rumptycloud.com/deployments/d8b2f4a1-6c3e-4f9a-b7d5-1e0c9a3f2b64?workspace=okonkwo-labs",
+  "SupportURL": "https://discord.gg/BnFdQrMBhC"
+}
