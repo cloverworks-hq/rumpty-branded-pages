@@ -42,11 +42,18 @@
 {{end}}
 
 {{define "email_mark"}}
-                          <img src="https://rumptycloud.com/email/pieces.png" width="166" height="32" alt="Rumpty Cloud" style="display:block;border:0;outline:none;width:166px;height:32px;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;font-weight:500;color:#0a0a0a;">
+                          <img src="https://console.rumptycloud.com/favicon.png" width="28" height="28" alt="" style="display:block;border:0;outline:none;width:28px;height:28px;border-radius:6px;">
 {{end}}
 
 {{define "email_wordmark"}}
-                    {{template "email_mark" .}}
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td style="vertical-align:middle;padding:0 8px 0 0;">
+                          {{template "email_mark" .}}
+                        </td>
+                        <td class="r-fg" style="vertical-align:middle;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:28px;font-weight:600;letter-spacing:-0.2px;color:#0a0a0a;">RumptyCloud</td>
+                      </tr>
+                    </table>
 {{end}}
 
 {{define "email_banner"}}
@@ -81,9 +88,9 @@
                 <a href="https://rumptycloud.com/terms" class="r-muted" style="color:#5c5c5c;text-decoration:underline;">Terms</a> · <a href="https://rumptycloud.com/privacy" class="r-muted" style="color:#5c5c5c;text-decoration:underline;">Privacy</a> · <a href="https://rumptycloud.com/security" class="r-muted" style="color:#5c5c5c;text-decoration:underline;">Security</a> · <a href="https://console.rumptycloud.com/support" class="r-muted" style="color:#5c5c5c;text-decoration:underline;">Support</a>
               </p>
               <p class="r-muted" style="margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;color:#5c5c5c;">
-                © Cloverworks Limited<br>
-                Horizon Hub Building, 49 Chivita Avenue, Ajao Estate, Airport Road, Isolo, Lagos, Nigeria
+                © Cloverworks Limited
               </p>
+              <div data-rumpty-unsubscribe></div>
             </td>
           </tr>
 {{end}}
